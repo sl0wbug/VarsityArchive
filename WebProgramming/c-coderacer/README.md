@@ -35,8 +35,4 @@
 * SQLite3 extension enabled in PHP
 
 ### Local Setup
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/c-coderacer.git](https://github.com/YOUR_USERNAME/c-coderacer.git)
-   cd c-coderacer
+just clone the repo and make sure you got php with laravel on your local pc, directed to the folder "C-Code Racer" and run the server 
